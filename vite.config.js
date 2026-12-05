@@ -8,6 +8,7 @@ export default defineConfig({
     server: {
         proxy: {
             "/server/login.php": phpBackend,
+            "/server/signup.php": phpBackend,
             "/server/session.php": phpBackend,
             "/server/signout.php": phpBackend,
             "/server/public/api/blogs.php": phpBackend,

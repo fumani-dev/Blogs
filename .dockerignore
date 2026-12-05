@@ -13,6 +13,7 @@
 !src/**
 !server/
 !server/login.php
+!server/signup.php
 !server/session.php
 !server/signout.php
 !server/database.php

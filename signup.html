@@ -68,7 +68,7 @@
                         Create an <em class="font-serif text-emerald-950">account</em>
                     </h1>
 
-                    <form method="POST" action="/server/login.php" class="mt-8 grid gap-5">
+                    <form id="signup-form" method="POST" action="/server/signup.php" class="mt-8 grid gap-5">
                         <div class="grid gap-2">
                             <label for="email" class="text-sm font-semibold text-zinc-800">Email address</label>
                             <input
@@ -76,6 +76,8 @@
                                 name="email"
                                 type="email"
                                 autocomplete="email"
+                                maxlength="254"
+                                required
                                 placeholder="you@example.com"
                                 class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
                             />
@@ -87,6 +89,7 @@
                                 name="username"
                                 type="text"
                                 autocomplete="username"
+                                required
                                 placeholder="e.g. techreader"
                                 maxlength="64"
                                 class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
@@ -99,10 +102,12 @@
                                 name="password"
                                 type="password"
                                 autocomplete="new-password"
+                                required
                                 placeholder="Create a password"
                                 class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
                             />
                         </div>
+                        <p id="signup-error" role="alert" class="text-sm font-medium text-red-800 [&:not(:empty)]:rounded-lg [&:not(:empty)]:bg-red-50 [&:not(:empty)]:p-3"></p>
                         <button
                             type="submit"
                             class="min-h-12 rounded-lg bg-emerald-950 px-5 py-3 font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 disabled:opacity-60"
@@ -113,5 +118,6 @@
                 </section>
             </main>
         </div>
+        <script type="module" src="/src/signup.js"></script>
     </body>
 </html>

@@ -3,7 +3,7 @@ import { showErrorPage } from "./error-pages.js";
 import { signOut } from "./signout.js";
 
 let blogs;
-// Show five posts on the first render and five more per click.
+// Show six posts on the first render and five more per click.
 const pageSize = 6;
 
 const nav = document.getElementById("nav");
@@ -15,7 +15,7 @@ const navLinks = ["subscribe", "Get in touch", "Login"];
 
 navLinks.forEach((link, index) => {
     const a = document.createElement("a");
-    a.className = "py-2 px-3 tracking-wider underline underline" + "underline-offset-11 font-semibold";
+    a.className = "py-2 px-3 tracking-wider underline underline underline-offset-11 font-semibold";
 
     a.textContent = link;
     a.href = "/src/" + link + ".php";
