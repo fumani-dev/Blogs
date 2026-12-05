@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+button,
+a {
+    cursor: pointer;
+}
+
+@font-face {
+    font-family: "Roboto";
+    src: url("/font/Roboto-Light.ttf");
+}
+
+form input:not([type="search"]) {
+    border: 1px solid #333;
+}

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="src/style.css" />
+        <title>Fumani's Blog</title>
+    </head>
+    <body class="bg-amber-50 text-black flex flex-col min-h-lvh">
+        <section
+            id="hero"
+            class="relative isolate flex min-h-svh flex-col justify-center overflow-hidden bg-amber-300 px-5 pb-10 pt-32 sm:px-10 lg:px-16"
+        >
+            <svg
+                aria-hidden="true"
+                class="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[60%] w-full text-amber-400"
+                viewBox="0 0 1440 600"
+                preserveAspectRatio="none"
+            >
+                <path
+                    fill="currentColor"
+                    d="M0 430C268 430 427 293 650 301C863 309 969 380 1149 277C1279 203 1308 64 1440 0V600H0Z"
+                />
+                <path
+                    fill="#d97706"
+                    fill-opacity=".24"
+                    d="M0 535C260 535 458 413 685 420C920 427 1029 480 1198 359C1304 283 1355 167 1440 110V600H0Z"
+                />
+            </svg>
+            <header class="absolute inset-x-5 top-10 z-10 flex justify-between sm:inset-x-10 lg:inset-x-16">
+                <div id="logo" class="text-3xl font-extrabold">
+                    Blogs<span class="text-green-700 font-serif">.</span>
+                </div>
+                <nav id="nav" class="flex gap-3.5"></nav>
+            </header>
+
+            <div class="mx-auto grid w-full max-w-7xl items-center gap-8 lg:grid-cols-2 lg:gap-12">
+                <article>
+                    <h1 class="text-[clamp(2.875rem,7.5vw,7rem)] leading-[0.88] tracking-[-0.07em] text-stone-950">
+                        <span class="block font-black">Your Daily</span>
+                        <span class="relative mt-2 inline-block whitespace-nowrap font-serif font-bold tracking-[-0.075em] text-emerald-950 italic after:absolute after:inset-x-1 after:-bottom-2 after:h-2 after:-rotate-2 after:rounded-[50%] after:bg-emerald-900/30 after:content-[''] sm:mt-3 sm:after:-bottom-3">
+                            Tech Stack:
+                        </span>
+                    </h1>
+                    <p class="mt-8 max-w-[34ch] text-pretty text-lg leading-relaxed text-stone-800 sm:mt-10 sm:text-xl">
+                        Short reads on <strong class="font-semibold text-emerald-950">code, developer tools, and building for the web.</strong>
+                    </p>
+                </article>
+
+                <svg aria-hidden="true" class="mx-auto w-full max-w-lg" viewBox="0 0 510 380" fill="none">
+                    <!-- Offset pages give the featured article a paper-stack silhouette. -->
+                    <rect x="95" y="64" width="345" height="263" rx="19" transform="rotate(7 95 64)" fill="#f59e0b" stroke="#292524" stroke-width="2"/>
+                    <rect x="57" y="59" width="345" height="263" rx="19" transform="rotate(-6 57 59)" fill="#a7c8a2" stroke="#292524" stroke-width="2"/>
+                    <rect x="76" y="56" width="352" height="268" rx="18" fill="#fffbeb" stroke="#292524" stroke-width="2"/>
+                    <path d="M76 94h352" stroke="#292524" stroke-width="2"/>
+                    <circle cx="97" cy="75" r="3.5" fill="#d97706"/>
+                    <circle cx="110" cy="75" r="3.5" fill="#d97706"/>
+                    <circle cx="123" cy="75" r="3.5" fill="#d97706"/>
+                    <path d="M366 75h41" stroke="#78716c" stroke-width="3" stroke-linecap="round"/>
+
+                    <!-- Featured story with a cover, headline, and summary. -->
+                    <rect x="96" y="113" width="145" height="104" rx="10" fill="#274338"/>
+                    <circle cx="196" cy="146" r="15" fill="#fcd34d"/>
+                    <path d="M101 205l47-46 36 33 20-19 32 32v5H101z" fill="#a7c8a2"/>
+                    <rect x="258" y="121" width="52" height="12" rx="6" fill="#fcd34d"/>
+                    <path d="M258 150h133m-133 19h103" stroke="#292524" stroke-width="7" stroke-linecap="round"/>
+                    <path d="M258 191h124m-124 13h87" stroke="#a8a29e" stroke-width="4" stroke-linecap="round"/>
+
+                    <!-- Two smaller entries suggest a browsable article feed. -->
+                    <path d="M96 233h311" stroke="#d6d3d1" stroke-width="2"/>
+                    <rect x="96" y="250" width="45" height="49" rx="7" fill="#fcd34d"/>
+                    <rect x="258" y="250" width="45" height="49" rx="7" fill="#a7c8a2"/>
+                    <path d="M151 259h80m-80 13h57m105-13h85m-85 13h60" stroke="#57534e" stroke-width="4" stroke-linecap="round"/>
+                    <path d="M151 288h35m127 0h35" stroke="#a8a29e" stroke-width="3" stroke-linecap="round"/>
+                </svg>
+            </div>
+        </section>
+
+        <main class="mt-20 flex-1 overflow-y-scroll px-5 sm:px-10 lg:px-16">
+            <section>
+                <form id="form" role="search" class="mb-10 w-full max-w-xl">
+                    <label for="searchFor" class="mb-2 block text-sm font-semibold text-neutral-800">
+                        Search blogs
+                    </label>
+                    <div class="flex min-h-14 items-center gap-2 rounded-xl border border-neutral-300 bg-white p-1.5 shadow-sm focus-within:border-amber-600 focus-within:ring-2 focus-within:ring-amber-500/35">
+                        <span
+                            aria-hidden="true"
+                            class="relative ml-3 size-3.5 shrink-0 rounded-full border-2 border-neutral-500 after:absolute after:-right-1 after:-bottom-0.5 after:h-0.5 after:w-1.5 after:rotate-45 after:rounded-full after:bg-neutral-500"
+                        ></span>
+                        <input
+                            id="searchFor"
+                            type="search"
+                            placeholder="Search by blog title"
+                            class="min-w-0 flex-1 bg-transparent px-1 py-2 text-base text-neutral-900 placeholder:text-neutral-500 focus:outline-none"
+                        />
+
+                        <button
+                            type="submit"
+                            id="searchBtn"
+                            class="min-h-11 shrink-0 rounded-lg bg-neutral-900 px-4 text-sm font-semibold text-white transition-colors hover:bg-amber-300 hover:text-neutral-900 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:px-5"
+                        >
+                            Search
+                        </button>
+                    </div>
+                </form>
+            </section>
+            <h2 class="text-3xl font-light font-serif mb-2">Recent.</h2>
+            <section class="pb-20">
+                <div class="grid sm:grid-cols-1 md:grid-cols-3 gap-x-2 gap-y-5" id="blogsArea">
+                    <template id="template">
+                        <article class="relative even:bg-black/3 py-10 px-10 rounded-xl">
+                            <img class="mb-5 aspect-video w-full object-cover" alt="" loading="lazy" decoding="async" hidden />
+                            <h2 id="title" class="text-xl font-semibold"></h2>
+
+                            <p id="timestamp" class="text-sm"></p>
+                            <p id="content" class="my-12"></p>
+                            <div id="tags" class="flex gap-x-3.5 text-black"></div>
+
+                            <button type="button" id="manageBtn" class="underline absolute top-2 right-4"></button>
+                        </article>
+                    </template>
+                </div>
+                <div id="loadMoreBtnContainer" class="flex flex-1 items-center justify-center"></div>
+            </section>
+        </main>
+        <script type="module" src="/src/main.js"></script>
+    </body>
+</html>

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="src/style.css" />
+        <title>Create an account | Fumani's Blog</title>
+    </head>
+    <body class="relative isolate min-h-svh bg-amber-300 text-stone-950">
+        <svg
+            aria-hidden="true"
+            class="pointer-events-none absolute inset-x-0 bottom-0 -z-10 h-[60%] w-full text-amber-400"
+            viewBox="0 0 1440 600"
+            preserveAspectRatio="none"
+        >
+            <path
+                fill="currentColor"
+                d="M0 430C268 430 427 293 650 301C863 309 969 380 1149 277C1279 203 1308 64 1440 0V600H0Z"
+            />
+            <path
+                fill="#d97706"
+                fill-opacity=".24"
+                d="M0 535C260 535 458 413 685 420C920 427 1029 480 1198 359C1304 283 1355 167 1440 110V600H0Z"
+            />
+        </svg>
+
+        <div class="grid min-h-svh grid-rows-[auto_1fr]">
+            <header>
+                <div class="flex items-start justify-between px-5 pt-10 sm:px-10 lg:px-16">
+                    <a href="index.html" class="text-3xl font-extrabold"
+                        >Blogs<span class="text-green-700 font-serif">.</span></a
+                    >
+                    <a
+                        href="index.html"
+                        class="rounded-full border border-stone-900/30 px-4 py-2 text-sm font-semibold transition-colors hover:bg-amber-50 focus-visible:outline-2 focus-visible:outline-offset-2"
+                    >
+                        <span aria-hidden="true">←</span> Back to blogs
+                    </a>
+                </div>
+            </header>
+
+            <main class="grid place-items-center px-5 py-10 sm:px-10 md:py-16">
+                <section
+                    aria-labelledby="account-heading"
+                    class="w-full max-w-md rounded-[1.625rem] border-2 border-stone-900 bg-amber-50 p-6 shadow-[5px_5px_0_#a7c8a2,5px_5px_0_2px_#292524,10px_10px_0_#d97706,10px_10px_0_2px_#292524] sm:p-9"
+                >
+                    <nav
+                        aria-label="Account access"
+                        class="mb-9 flex gap-1 rounded-lg border border-amber-300 bg-amber-100 p-1"
+                    >
+                        <a
+                            href="login.html"
+                            class="min-w-0 flex-1 rounded-md px-4 py-2 text-center text-sm font-semibold text-zinc-600 hover:text-zinc-950"
+                            >Log in</a
+                        >
+                        <a
+                            href="signup.html"
+                            aria-current="page"
+                            class="min-w-0 flex-1 rounded-md px-4 py-2 text-center text-sm font-semibold bg-amber-300 text-stone-950 ring-1 ring-amber-500"
+                            >Sign up</a
+                        >
+                    </nav>
+
+                    <h1
+                        id="account-heading"
+                        class="text-[clamp(2.25rem,5vw,3.25rem)] leading-none font-bold tracking-[-0.055em]"
+                    >
+                        Create an <em class="font-serif text-emerald-950">account</em>
+                    </h1>
+
+                    <form method="POST" action="/server/login.php" class="mt-8 grid gap-5">
+                        <div class="grid gap-2">
+                            <label for="email" class="text-sm font-semibold text-zinc-800">Email address</label>
+                            <input
+                                id="email"
+                                name="email"
+                                type="email"
+                                autocomplete="email"
+                                placeholder="you@example.com"
+                                class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+                            />
+                        </div>
+                        <div class="grid gap-2">
+                            <label for="username" class="text-sm font-semibold text-zinc-800">Username</label>
+                            <input
+                                id="username"
+                                name="username"
+                                type="text"
+                                autocomplete="username"
+                                placeholder="e.g. techreader"
+                                maxlength="64"
+                                class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+                            />
+                        </div>
+                        <div class="grid gap-2">
+                            <label for="password" class="text-sm font-semibold text-zinc-800">Password</label>
+                            <input
+                                id="password"
+                                name="password"
+                                type="password"
+                                autocomplete="new-password"
+                                placeholder="Create a password"
+                                class="h-12 w-full rounded-lg border-zinc-300! bg-white px-3.5 text-base text-zinc-900 placeholder:text-zinc-500 focus-visible:border-emerald-800! focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-800"
+                            />
+                        </div>
+                        <button
+                            type="submit"
+                            class="min-h-12 rounded-lg bg-emerald-950 px-5 py-3 font-semibold text-white transition-colors hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-900 disabled:opacity-60"
+                        >
+                            Create an account
+                        </button>
+                    </form>
+                </section>
+            </main>
+        </div>
+    </body>
+</html>
