@@ -1,4 +1,6 @@
 @import "tailwindcss";
+@source "../*.php";
+@source "../err/*.php";
 
 button,
 a {
@@ -7,9 +9,9 @@ a {
 
 @font-face {
     font-family: "Roboto";
-    src: url("/font/Roboto-Light.ttf");
+    src: url("../font/Roboto-Light.ttf");
 }
 
-form input:not([type="search"]) {
-    border: 1px solid #333;
+body {
+    font-family: "Roboto", system-ui, -apple-system, sans-serif;
 }

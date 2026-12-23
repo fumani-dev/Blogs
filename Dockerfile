@@ -1,16 +1,20 @@
-FROM node:24-bookworm-slim AS frontend
+FROM node:24-bookworm-slim AS css
 WORKDIR /app
 COPY package.json package-lock.json ./
 RUN npm ci
-COPY index.html login.html signup.html vite.config.js ./
-COPY err/code_*.html err/
+COPY src/style.css src/style.css
 COPY public/ public/
-COPY src/ src/
+COPY *.php ./
+COPY err/code_*.php err/
 RUN npm run build
 
 FROM php:8.4-apache-bookworm
 RUN docker-php-ext-install pdo_mysql
-COPY --from=frontend /app/dist/ /var/www/html/
-COPY server/login.php server/signup.php server/session.php server/signout.php server/database.php /var/www/blog/server/
-COPY server/public/api/blogs.php /var/www/blog/server/public/api/
+RUN install -d -o www-data -g www-data /var/www/blog/uploads/blog-covers
+
+COPY --from=css /app/dist/assets/style.css /var/www/html/assets/style.css
+COPY public/ /var/www/html/
+COPY index.php blog.php login.php signup.php manage.php logout.php /var/www/html/
+COPY server/common.php server/database.php /var/www/html/server/
+COPY err/code_*.php /var/www/html/err/
 COPY docker/blog.conf /etc/apache2/conf-enabled/blog.conf

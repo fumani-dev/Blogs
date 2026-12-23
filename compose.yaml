@@ -3,6 +3,8 @@ services:
     build: .
     ports:
       - "127.0.0.1:8080:80"
+    volumes:
+      - blog-uploads:/var/www/blog/uploads/blog-covers
     environment:
       DB_HOST: db
       DB_NAME: fumanide_blogs
@@ -31,3 +33,4 @@ services:
 
 volumes:
   mysql-data:
+  blog-uploads:
